@@ -1,0 +1,14 @@
+{
+  "title": "Capital Bikeshare station departures",
+  "subtitle": "Select a station and inspect June 2024 observed and estimated departures.",
+  "input": "daily.csv",
+  "x": "time",
+  "values": {
+    "observed": "Observed departures",
+    "poisson": "Poisson estimate",
+    "lag168": "Weekly naive estimate"
+  },
+  "temporal": true,
+  "group": "station",
+  "group_label": "Station"
+}

@@ -1,0 +1,17 @@
+{
+  "202404.zip": {
+    "url": "https://s3.amazonaws.com/capitalbikeshare-data/202404-capitalbikeshare-tripdata.zip",
+    "sha256": "b1752b59d3cd174ce65ddb215edc50c727849fb6b8e11f077112cd982f3dfa74",
+    "bytes": 18097545
+  },
+  "202405.zip": {
+    "url": "https://s3.amazonaws.com/capitalbikeshare-data/202405-capitalbikeshare-tripdata.zip",
+    "sha256": "ef1120e68c1744251451a12bf003e74eed58f14f53547122302e1821b6e1c142",
+    "bytes": 19399362
+  },
+  "202406.zip": {
+    "url": "https://s3.amazonaws.com/capitalbikeshare-data/202406-capitalbikeshare-tripdata.zip",
+    "sha256": "d3e7b270fca3daec928f1d60120c72242420a1bb055165f667f78ef4e022828c",
+    "bytes": 24847557
+  }
+}

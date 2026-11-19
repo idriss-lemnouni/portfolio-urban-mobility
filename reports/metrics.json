@@ -1,0 +1,26 @@
+{
+  "station_count": 12,
+  "rides": 124215,
+  "training_station_hours": 15552,
+  "test_station_hours": 8640,
+  "test_june_departures": 44666,
+  "mae_departures": {
+    "Weekly naive": 2.7822916666666666,
+    "Weekday profile": 2.2236524470899472,
+    "Poisson boosting": 2.183328062714411
+  },
+  "station_member_share": {
+    "14th & V St NW": 0.6861741038771031,
+    "15th & P St NW": 0.6899976353747931,
+    "1st & M St NE": 0.6631188118811882,
+    "37th & O St NW / Georgetown University": 0.6374799786438868,
+    "4th St & Madison Dr NW": 0.3217303142953701,
+    "5th & K St NW": 0.6940554821664465,
+    "Columbus Circle / Union Station": 0.6780210867802109,
+    "Eastern Market Metro / Pennsylvania Ave & 8th St SE": 0.6500658761528326,
+    "Jefferson Dr & 14th St SW": 0.2347743767750079,
+    "Lincoln Memorial": 0.1931317874963311,
+    "M St & Delaware Ave NE": 0.6601326030556356,
+    "New Hampshire Ave & T St NW": 0.7087833706949256
+  }
+}
